@@ -1,5 +1,8 @@
 LMAO
 
+<img width="1903" height="1036" alt="image" src="https://github.com/user-attachments/assets/e94b384b-0e45-4be7-ac2d-0dd78f8aa3fb" />
+
+
 
 # All these links are in their metadata:
 https://ai-game.dev
@@ -53,7 +56,10 @@ https://www.zoocode.dev/
 https://youtu.be/Sknh2p12W8c
 
 
-# WHO USES FUCKING COPILOT TO VIBE CODE A GAME
+# WHO USES FUCKING COPILOT TO VIBE CODE A GAME|
+
+
+
 
 
 
