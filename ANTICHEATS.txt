@@ -1,0 +1,10 @@
+# ALL OF THESE ARE THE ANTICHEATS FOR v85
+
+- WardraftHub - (custom server-side anti-cheat backend; verifies PlayFab tickets, runs integrity challenges, receives cheat flags, issues kicks/bans)
+- Device Application Integrity (Meta/Oculus PSDK) - (platform device/app attestation; gets an integrity token for the challenge/verify flow)
+- antimod - (Android device/mod scan; reports "MODS DETECTED" and tells the user to delete and reinstall)
+- kill - (client kill-switch; triggers on unknown/modded Canvas overlays, non-microphone voice sources, or hub kicks, then kills the process)
+- movement - (flags abnormal player movement: Fly, Speed, Teleport, Hover)
+- id_spoof - (detects a player claiming an identity that differs from their verified PlayFab/Photon user ID)
+- round_spoof - (detects tampered/faked round state: authority, match ID, start time, actor mismatch)
+- score_spoof - (detects raised/tampered score values in a round copy)
